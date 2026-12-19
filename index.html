@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>Pmmp5 | Plugin</title><link rel="icon" href="data:image/jpeg;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:linear-gradient(135deg,#4a82ff,#7a5cff);--hg:linear-gradient(135deg,#2f6dff,#7a5cff 60%,#c026d3);--bg:#eef0fb;--card:#fff;--tx:#14161f;--mu:#7a8094;--pr:#2f6dff;--pr2:#7a5cff;--bd:#e6e8f2;--gold:#f5a623;--red:#ef4444;--sh:0 6px 24px #1b24501a}
+:root[data-theme=dark]{--bg:#0c0e15;--card:#171a25;--tx:#eef0f8;--mu:#97a0b8;--bd:#272b3b;--sh:0 6px 24px #0006}
+*{box-sizing:border-box;font-family:Vazirmatn,Tahoma,sans-serif;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);min-height:100vh;background-image:radial-gradient(900px 400px at 100% -10%,#2f6dff22,transparent),radial-gradient(700px 400px at 0 0,#a855f71f,transparent);background-attachment:fixed;padding-bottom:120px}
+.wrap{max-width:580px;margin:auto;padding:14px}
+svg.i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.25em}
+.f svg.i{fill:currentColor}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:26px;padding:16px;margin-bottom:14px;box-shadow:var(--sh);animation:up .35s ease both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+h2,h3{margin:.2em 0}.mu{color:var(--mu);font-size:13px}a{color:var(--pr);cursor:pointer;text-decoration:none}
+.inp{position:relative;margin:6px 0 12px}.inp input,.inp select,.inp textarea,.plain{width:100%;padding:14px 46px 14px 14px;border:1.5px solid var(--bd);border-radius:18px;background:var(--bg);color:var(--tx);font-size:15px;transition:.2s}
+.inp>.i{position:absolute;right:15px;top:15px;color:var(--mu)}.inp .eye{position:absolute;left:14px;top:14px;cursor:pointer;color:var(--mu)}
+.inp input:focus,.inp select:focus,.plain:focus{outline:none;border-color:var(--pr);box-shadow:0 0 0 4px #2f6dff22}
+.plain{padding:14px}
+label.l{font-size:13px;color:var(--mu);display:block;margin-top:6px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border:0;border-radius:99px;background:var(--g);color:#fff;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 8px 22px #2f6dff44;transition:.2s}
+.btn:active{transform:scale(.97)}.btn.s{display:inline-flex;width:auto;padding:8px 15px;font-size:13px;box-shadow:none}.btn.g{background:var(--bd);color:var(--tx)}.btn.r{background:#ef444420;color:var(--red)}
+.logo{width:70px;height:70px;border-radius:22px;background:#2a0a3a;overflow:hidden;color:#4a82ff;display:grid;place-items:center;margin:0 auto 12px;font-size:30px;box-shadow:0 10px 30px #2f6dff55}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px}.brand .logo{width:42px;height:42px;border-radius:14px;margin:0;font-size:19px}
+.av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;cursor:pointer;border:2.5px solid var(--pr);flex:none;position:relative}
+.av.sm{width:34px;height:34px;font-size:13px;border-width:2px}.av.big{width:86px;height:86px;font-size:34px;margin:auto}
+.dot{position:absolute;bottom:0;left:0;width:11px;height:11px;border-radius:50%;background:#22c55e;border:2px solid var(--card)}
+.tick{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--pr);color:#fff;margin-inline-start:4px;vertical-align:middle}.tick.o{background:var(--gold)}.tick svg{width:10px;height:10px;stroke-width:3.5}
+.tag{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:99px;font-size:12px;background:#f5a62320;color:var(--gold);border:1px solid #f5a62355}.tag.vip{background:#a855f720;color:#a855f7;border-color:#a855f755}.tag.b{background:#2f6dff1a;color:var(--pr);border-color:#2f6dff44}
+.hero{background:var(--hg);color:#fff;border-radius:28px;padding:20px;margin-bottom:14px;position:relative;overflow:hidden;box-shadow:0 12px 34px #2f6dff55}
+.hero:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:#ffffff1c;left:-50px;top:-60px}
+.stats{display:flex;gap:10px;margin-top:14px}.stats div{flex:1;background:#ffffff26;border-radius:16px;padding:10px;text-align:center;backdrop-filter:blur(6px)}.stats b{display:block;font-size:20px}.stats span{font-size:11px;opacity:.9}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;background:var(--card);border:1.5px solid var(--bd);cursor:pointer;font-size:13px;font-weight:600;transition:.2s;box-shadow:var(--sh)}.chip.on{background:var(--g);color:#fff;border-color:transparent}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mode{border-radius:22px;padding:18px 6px;text-align:center;cursor:pointer;font-weight:700;font-size:12.5px;color:#fff;transition:.2s;box-shadow:var(--sh)}.mode:active{transform:scale(.95)}.mode svg{width:34px;height:34px;display:block;margin:0 auto 8px}.mode small{display:block;font-weight:400;opacity:.85;font-size:11px}
+.cover{height:130px;border-radius:20px;display:grid;place-items:center;color:#fff;margin:10px 0;overflow:hidden}.cover svg{width:56px;height:56px;opacity:.9}.cover img{width:100%;height:100%;object-fit:cover}
+.act{display:flex;gap:4px;border-top:1px solid var(--bd);padding-top:10px;margin-top:10px;flex-wrap:wrap}.act button{border:0;background:none;color:var(--mu);font-size:13.5px;cursor:pointer;padding:6px 10px;border-radius:12px;display:flex;gap:5px;align-items:center;transition:.2s}.act button:hover{background:var(--bd)}.act .on{color:var(--red)}.act .sv.on{color:var(--pr)}
+.nav{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:min(95%,560px);background:var(--card);border:1px solid var(--bd);border-radius:99px;display:flex;justify-content:space-around;padding:7px;box-shadow:0 12px 40px #0004;z-index:5;backdrop-filter:blur(14px)}
+.nav button{border:0;background:none;color:var(--mu);padding:8px 14px;border-radius:99px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;transition:.25s}.nav svg{width:22px;height:22px}.nav .on{background:linear-gradient(135deg,#2f6dff22,#7a5cff22);color:var(--pr);font-weight:700}
+.menu{position:fixed;top:68px;left:14px;background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:8px;z-index:9;min-width:200px;box-shadow:0 14px 40px #0004;animation:up .2s}.menu div{padding:12px 14px;border-radius:14px;cursor:pointer;display:flex;gap:10px;align-items:center}.menu div:hover{background:var(--bd)}
+.msg{display:flex;gap:8px;margin:10px 0;align-items:flex-end}.msg.me{flex-direction:row-reverse}.bub{padding:9px 14px;border-radius:20px 20px 20px 6px;background:var(--bd);max-width:78%;font-size:14px}.me .bub{background:var(--g);color:#fff;border-radius:20px 20px 6px 20px}.bub small{display:block;opacity:.65;font-size:10.5px;margin-top:3px}
+.tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--bd);padding:5px;border-radius:99px;margin-bottom:12px}.tabs button{flex:1;border:0;background:none;padding:10px;border-radius:99px;color:var(--mu);font-weight:700;cursor:pointer;display:flex;gap:6px;justify-content:center;align-items:center}.tabs .on{background:var(--g);color:#fff}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--bd)}
+.toast{position:fixed;top:16px;left:50%;transform:translateX(-50%);background:#14161f;color:#fff;padding:12px 20px;border-radius:99px;z-index:20;display:flex;gap:8px;align-items:center;box-shadow:0 10px 30px #0006;animation:up .25s}
+.news{border-inline-start:4px solid var(--gold)}.empty{text-align:center;color:var(--mu);padding:30px}.empty svg{width:48px;height:48px;opacity:.5}
+.cap{display:flex;align-items:center;gap:10px;border:1.5px solid var(--bd);border-radius:18px;padding:13px;margin:6px 0 14px;background:var(--bg);cursor:pointer}.cap input{width:22px;height:22px;accent-color:var(--pr)}.cap .i{margin-inline-start:auto;color:var(--pr)}
+.lg{width:100%;height:100%;object-fit:cover;display:block}
+.av.gold{border-color:var(--gold);box-shadow:0 0 14px #f5a62388}
+.pcover{height:140px}
+.pav{margin-top:-48px;display:inline-block;position:relative;padding:4px;border-radius:50%;background:var(--card)}.pav>.av{position:relative;z-index:1}
+.pav.ring::before{content:"";position:absolute;inset:-3px;border-radius:50%;background:conic-gradient(#f5a623,#ef4444,#a855f7,#3b82f6,#f5a623);animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes sh{to{background-position:200%}}
+.shine{background:linear-gradient(90deg,#f5a623,#ef4444,#a855f7,#f5a623);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 3s linear infinite}
+.pst div{background:var(--bg)!important;color:var(--tx)}
+.rk{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--bd)}.rk.r0{background:linear-gradient(135deg,#f5a623,#facc15);color:#fff}.rk.r1{background:#9ca3af;color:#fff}.rk.r2{background:#c2763a;color:#fff}
+.adb{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:linear-gradient(135deg,#f5a62322,#a855f722);border:1px solid #f5a62355;margin-bottom:14px;color:var(--tx);box-shadow:var(--sh)}.adb img{width:100%;max-height:170px;object-fit:cover}.adb div{padding:12px 16px}
+.pal{width:34px;height:34px;border-radius:50%;display:inline-block;cursor:pointer;margin:0 4px;border:3px solid var(--card);box-shadow:0 0 0 1px var(--bd)}
+footer{text-align:center;color:var(--mu);font-size:12px;padding:14px;line-height:2}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-5.4A8 8 0 1 1 21 12z"/></symbol>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v4h16v-4"/></symbol>
+<symbol id="news" viewBox="0 0 24 24"><rect x="3" y="4" width="15" height="16" rx="2"/><path d="M18 8h3v10a2 2 0 0 1-2 2M7 9h7M7 13h7M7 17h4"/></symbol>
+<symbol id="crown" viewBox="0 0 24 24"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></symbol>
+<symbol id="comment" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M21 10l-6-6v4C8 8 4 12 3 19c3-4 7-6 12-6v4z"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+<symbol id="settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></symbol>
+<symbol id="logout" viewBox="0 0 24 24"><path d="M10 4H5v16h5M16 8l4 4-4 4M20 12H9"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M9 3h6l-1 6 4 4H6l4-4zM12 13v8"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z"/></symbol>
+<symbol id="trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5 7-5s7 1.5 7 5M16 5a3.5 3.5 0 0 1 0 7M18 15c2 .6 4 2 4 5"/></symbol>
+<symbol id="cs2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v6M12 17v6M1 12h6M17 12h6"/></symbol>
+<symbol id="rp" viewBox="0 0 24 24"><path d="M4 5h10v7a5 5 0 0 1-10 0z"/><path d="M8 9v1M11 9v1M7 13c1 1 3 1 4 0M14 8h6v6a4 4 0 0 1-6 3"/></symbol>
+<symbol id="prac" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="bw" viewBox="0 0 24 24"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></symbol>
+<symbol id="gta" viewBox="0 0 24 24"><path d="M5 16v-4l2-5h10l2 5v4M3 16h18v3H3z"/><circle cx="7.5" cy="16" r="1"/><circle cx="16.5" cy="16" r="1"/></symbol>
+<symbol id="all" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></symbol>
+</defs></svg>
+<div id="app" class="wrap"></div><div id="tt"></div>
+<script>
+const MODES=[["cs2","Cs2","کانتر استریک","#f97316,#ef4444"],["rp","RolePlay","رول پلی","#8b5cf6,#d946ef"],["prac","Practice","پرکتیس","#10b981,#06b6d4"],["bw","Bedwars","بدوارز","#f43f5e,#fb923c"],["gta","Gta","جی تی ای","#3b82f6,#6366f1"]];
+const LOGOIMG='<img class="lg" src="data:image/jpeg;base64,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">';
+const OWNER="RealRaven",MM=k=>MODES.find(m=>m[0]==k);
+const ic=(n,c="")=>`<svg class="i ${c}"><use href="#${n}"/></svg>`;
+let mem={};
+const L=(k,d)=>{try{const v=localStorage.getItem("p5_"+k);return v?JSON.parse(v):(k in mem?mem[k]:d)}catch(e){return k in mem?mem[k]:d}};
+const S=(k,v)=>{mem[k]=v;try{localStorage.setItem("p5_"+k,JSON.stringify(v))}catch(e){}};
+/* ====== اینجا تنظیمات Firebase خودت را بگذار ====== */
+const FIREBASE_CONFIG={apiKey:"AIzaSyCwU3Dd7XWCrL6wJKY7mY0im5txjHA6OJI",authDomain:"pmmp5-plugin-61a16.firebaseapp.com",projectId:"pmmp5-plugin-61a16",appId:"1:653944744021:web:721bb20059959a9da34cdc"};
+/* ================================================= */
+if(FIREBASE_CONFIG.apiKey.startsWith("PASTE")){document.getElementById("app").innerHTML='<div class="card" style="margin-top:30px;text-align:center"><h2>تنظیمات Firebase وارد نشده</h2><p class="mu">فایل را با ادیتور باز کن و FIREBASE_CONFIG را با اطلاعات پروژه‌ات جایگزین کن.</p></div>';throw new Error("setup")}
+const APP=document.getElementById("app");
+APP.innerHTML='<div class="card" style="margin-top:30px;text-align:center"><h2>در حال اتصال...</h2><p class="mu">اگر فیلترشکن روشن نیست یا کند است، این پیام تا چند ثانیه دیگر با توضیح بیشتر عوض می‌شود.</p></div>';
+let fbAuth,db;
+let users=[],plugins=[],news=[],chat=[],pm=[],settings=[],seen={},pmA=[],pmB=[],unsub=[],snap={},signing=false;
+const COL={users:"uid",plugins:"id",news:"id",chat:"id",pm:"id",settings:"id"};
+const getC=c=>({users,plugins,news,chat,pm,settings}[c]);
+function setC(c,a){if(c=="users")users=a;if(c=="plugins")plugins=a;if(c=="news")news=a;if(c=="chat")chat=a;if(c=="pm")pm=a;if(c=="settings")settings=a}
+function mark(c){snap[c]={};getC(c).forEach(x=>snap[c][x[COL[c]]]=JSON.stringify(x))}
+function saveAll(){for(const c in COL){const k=COL[c],cur={};getC(c).forEach(x=>{if(x[k]==null)x[k]=Date.now()+""+Math.floor(100+Math.random()*900);cur[x[k]]=JSON.stringify(x)});
+const old=snap[c]||{};for(const id in cur)if(old[id]!==cur[id])db.collection(c).doc(String(id)).set(JSON.parse(cur[id])).catch(e=>toast("خطا: "+e.code));
+for(const id in old)if(!(id in cur)&&c!="users")db.collection(c).doc(String(id)).delete().catch(()=>{});snap[c]=cur}}
+function softRender(){if(!me||["upload","login","signup"].includes(page))return;const a=document.activeElement;
+if(a&&a.matches&&a.matches("input,textarea,select")){const id=a.id,v=a.value,p=a.selectionStart;render();const e=id&&$("#"+id);if(e){e.value=v;e.focus();try{e.setSelectionRange(p,p)}catch(_){}}}else render()}
+function sub(c,q,cmp){unsub.push(q.onSnapshot(s=>{setC(c,s.docs.map(d=>d.data()).sort(cmp));mark(c);softRender()},e=>toast("خطا در اتصال: "+e.code)))}
+function mergePm(){const m={};[...pmA,...pmB].forEach(x=>m[x.id]=x);pm=Object.values(m).sort((a,b)=>a.id<b.id?-1:1);mark("pm");softRender()}
+function listen(){const l=me.name.toLowerCase(),byId=(a,b)=>a.id<b.id?-1:1;
+sub("users",db.collection("users"),(a,b)=>a.name<b.name?-1:1);
+sub("plugins",db.collection("plugins"),(a,b)=>b.id-a.id);
+sub("news",db.collection("news"),(a,b)=>b.id-a.id);
+sub("settings",db.collection("settings"),()=>0);
+sub("chat",db.collection("chat").orderBy("id","desc").limit(100),byId);
+unsub.push(db.collection("pm").where("fl","==",l).onSnapshot(s=>{pmA=s.docs.map(d=>d.data());mergePm()},()=>{}));
+unsub.push(db.collection("pm").where("tl","==",l).onSnapshot(s=>{pmB=s.docs.map(d=>d.data());mergePm()},()=>{}));
+unsub.push(db.collection("seen").onSnapshot(s=>{seen={};s.forEach(d=>seen[d.data().n]=d.data().t)}))}
+const beat=()=>{if(me&&document.visibilityState=="visible")db.collection("seen").doc(me.name.toLowerCase()).set({n:me.name,t:Date.now()}).catch(()=>{})};
+setInterval(beat,90000);
+function start(name){me={name};listen();if(page=="login"||page=="signup")page="home";render();beat()}
+const cimg=(f,w=480)=>new Promise(r=>{if(!f)return r("");const i=new Image();i.onload=()=>{const s=Math.min(1,w/i.width),c=document.createElement("canvas");c.width=i.width*s;c.height=i.height*s;c.getContext("2d").drawImage(i,0,0,c.width,c.height);r(c.toDataURL("image/jpeg",.7))};i.src=URL.createObjectURL(f)});
+let me=null,page="login",mode="all",menu=false,tab="pub",pmTo="",openC=null,msg="",sort="new",q="",showPw=false;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const U=n=>users.find(u=>u.name===n);
+const isOwner=()=>me&&me.name===OWNER,isAdmin=()=>me&&(isOwner()||U(me.name)?.admin);
+const tk=n=>U(n)?.tick?`<span class="tick ${n===OWNER?"o":""}">${ic("check")}</span>`:"";
+const col=n=>{let h=0;for(const c of n)h=h*31+c.charCodeAt(0);return `linear-gradient(135deg,hsl(${h%360},80%,55%),hsl(${(h+60)%360},80%,45%))`};
+const avatar=(n,c="")=>{const a=U(n)?.av;return `<div class="av ${c}${n===OWNER?" gold":""}" style="background:${a?`url(${a}) center/cover`:col(n)}">${a?"":esc(n[0].toUpperCase())}${Date.now()-(seen[n]||0)<200000?'<i class="dot"></i>':""}</div>`};
+const go=p=>{page=p;menu=false;msg="";render();scrollTo(0,0)};
+
+const toast=t=>{$("#tt").innerHTML=`<div class="toast">${ic("check")}${esc(t)}</div>`;setTimeout(()=>$("#tt").innerHTML="",2200)};
+const tm=()=>new Date().toLocaleTimeString("fa-IR",{hour:"2-digit",minute:"2-digit"});
+
+function auth(k){const su=k=="signup";
+return `<div class="card" style="margin-top:24px;text-align:center"><div class="logo">${LOGOIMG}</div>
+<h2>${su?"ساخت حساب":"ورود به حساب"}</h2><p class="mu">${su?"به جمع سازندگان و گیمرها بپیوند":"خوش برگشتی! ادامه ماجرا را از همین‌جا بنویس."}</p><div style="text-align:right">
+<label class="l">نام کاربری</label><div class="inp">${ic("user")}<input id="u" placeholder="مثلاً code_master" autocomplete="off"></div>
+${su?`<label class="l">شماره موبایل</label><div class="inp">${ic("phone")}<input id="ph" placeholder="09123456789" inputmode="numeric"></div>`:""}
+<label class="l">رمز عبور</label><div class="inp">${ic("lock")}<input id="p" type="${showPw?"text":"password"}" placeholder="حداقل ۸ کاراکتر (حرف + عدد)" oninput="meter(this.value)"><span class="eye" onclick="showPw=!showPw;keep()">${ic("eye")}</span></div>
+${su?`<div style="height:6px;background:var(--bd);border-radius:9px;margin:-4px 0 12px"><div id="m" style="height:6px;border-radius:9px;width:0;transition:.3s"></div></div>
+<label class="l">تایید رمز عبور</label><div class="inp">${ic("lock")}<input id="p2" type="${showPw?"text":"password"}" placeholder="رمز عبور را دوباره بنویسید"></div>
+<label class="cap"><input type="checkbox" id="rb"><span>من ربات نیستم</span>${ic("shield")}</label>`:""}</div>
+<p style="color:var(--red);min-height:20px;margin:4px">${msg}</p>
+<button class="btn" onclick="${su?"doSignup()":"doLogin()"}">${su?"ثبت نام":"ورود"}</button><br>
+<span class="mu">${su?"حساب دارید؟":"حساب ندارید؟"} <a onclick="go('${su?"login":"signup"}')"><b>${su?"ورود":"ثبت نام"}</b></a></span></div>`}
+const vals=()=>["#u","#ph","#p","#p2"].map(s=>$(s)?.value||"");
+function keep(){const v=vals();render();["#u","#ph","#p","#p2"].forEach((s,i)=>{if($(s))$(s).value=v[i]});meter(v[2])}
+function meter(v){const m=$("#m");if(!m)return;const s=(v.length>=8)+/[a-z]/i.test(v)+/\d/.test(v)+/[^\w]/.test(v);m.style.width=s*25+"%";m.style.background=["#ef4444","#ef4444","#f59e0b","#22c55e","#22c55e"][s]}
+function err(t){msg=t;keep()}
+async function doSignup(){let[n,ph,p,p2]=vals();
+if(!/^[A-Za-z0-9_]{7,}$/.test(n))return err("نام کاربری حداقل ۷ حرف انگلیسی، عدد یا _ باشد");
+if(!/^09\d{9}$/.test(ph))return err("شماره موبایل نامعتبر است");
+if(p.length<8||!/\d/.test(p)||!/[a-z]/i.test(p))return err("رمز حداقل ۸ کاراکتر (حرف + عدد)");
+if(p!==p2)return err("رمزها یکسان نیستند");
+if(!$("#rb").checked)return err("تایید ربات نبودن الزامی است");
+if(n.toLowerCase()==OWNER.toLowerCase())n=OWNER;
+signing=true;
+try{toast("در حال ساخت حساب...");const c=await withTO(fbAuth.createUserWithEmailAndPassword(n.toLowerCase()+"@pmmp5.app",p));
+await c.user.updateProfile({displayName:n});
+await db.collection("users").doc(n.toLowerCase()).set({uid:n.toLowerCase(),name:n,admin:false,tick:n===OWNER});
+signing=false;start(n)}catch(e){signing=false;err(netMsg(e)||(e.code=="auth/email-already-in-use"?"این نام کاربری گرفته شده":"خطا: "+e.code))}}
+const withTO=(p,ms=15000)=>Promise.race([p,new Promise((_,j)=>setTimeout(()=>j({code:"timeout"}),ms))]);
+const netMsg=e=>(e.code=="timeout"||e.code=="auth/network-request-failed")?"اتصال به Firebase برقرار نشد. فیلترشکن را روشن کن و دوباره امتحان کن":null;
+async function doLogin(){const[n,,p]=vals();if(!n.trim()||!p)return err("نام کاربری و رمز را وارد کن");
+toast("در حال ورود...");
+try{await withTO(fbAuth.signInWithEmailAndPassword(n.trim().toLowerCase()+"@pmmp5.app",p))}catch(e){err(netMsg(e)||(["auth/invalid-credential","auth/user-not-found","auth/wrong-password","auth/invalid-login-credentials"].includes(e.code)?"نام کاربری یا رمز اشتباه است. اگر هنوز ثبت‌نام نکرده‌ای، اول ثبت‌نام کن":"خطا: "+e.code))}}
+
+function rateStars(p){const my=(p.ratings&&p.ratings[me.name])||0;return `<div class="stars">${[1,2,3,4,5].map(i=>`<span class="star ${i<=my?"on":""}" onclick="rate(${p.id},${i})">★</span>`).join("")}</div>`}
+function rate(id,v){const p=plugins.find(x=>x.id==id);p.ratings=p.ratings||{};p.ratings[me.name]=v;saveAll();render()}
+function reportP(id){const r=prompt("دلیل گزارش تخلف را بنویس:");if(!r)return;db.collection("reports").doc(String(Date.now())).set({id:Date.now(),by:me.name,target:"پلاگین #"+id,reason:r}).catch(()=>{});toast("گزارش ارسال شد")}
+function follow(n){const u=U(me.name);u.follows=u.follows||[];const i=u.follows.indexOf(n);i<0?u.follows.push(n):u.follows.splice(i,1);saveAll();render()}
+function confetti(){const c=document.createElement("div");c.className="confetti";document.body.appendChild(c);const cols=["#f5a623","#ef4444","#a855f7","#3b82f6","#10b981"];
+for(let i=0;i<60;i++){const d=document.createElement("div");d.className="conf";d.style.left=Math.random()*100+"vw";d.style.background=cols[i%cols.length];d.style.animationDelay=Math.random()*0.6+"s";c.appendChild(d)}
+setTimeout(()=>c.remove(),3200)}
+function card(p){const lk=p.likes.includes(me.name),sv=p.saves.includes(me.name),m=MM(p.mode),can=isOwner()||p.owner===me.name;
+return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><div style="display:flex;gap:10px;align-items:center;cursor:pointer" onclick="openU('${p.owner}')">${avatar(p.owner,"sm")}<div><b>${esc(p.owner)}</b>${tk(p.owner)}<div class="mu">سازنده: ${esc(p.maker)}</div></div></div>
+${can?`<button class="btn s r" onclick="del(${p.id})">${ic("trash")}</button>`:""}</div>
+<div class="cover" style="background:linear-gradient(135deg,${m[3]})">${p.img?`<img src="${p.img}">`:ic(m[0])}</div>
+<h3>${esc(p.name)}</h3><div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0"><span class="tag b">${ic(m[0])}${m[1]}</span>
+<span class="tag ${p.type=="vip"?"vip":""}">${p.type=="vip"?ic("crown")+"VIP • "+esc(p.price)+" تومان":ic("check")+"رایگان"}</span><span class="tag b">${ic("download")}${p.dl||0}</span></div>
+<div class="mu">پشتیبانی / خرید: <a href="https://rubika.ir/${esc(p.rid.replace("@",""))}" target="_blank">${esc(p.rid)}</a></div>
+${p.file?`<br><a class="btn s" href="${p.file}" download="${esc(p.fname)}" onclick="plugins.find(x=>x.id==${p.id}).dl=(plugins.find(x=>x.id==${p.id}).dl||0)+1;saveAll()">${ic("download")}دانلود</a>`:""}
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px">${rateStars(p)}<span class="mu">میانگین ${avgR(p).toFixed(1)}★</span></div>
+<div class="act"><button class="${lk?"on f":""}" onclick="tg(${p.id},'likes')">${ic("heart")}${p.likes.length}</button>
+<button onclick="openC=openC==${p.id}?null:${p.id};render()">${ic("comment")}${p.comments.length}</button>
+<button onclick="fw(${p.id})">${ic("share")}فروارد</button><button class="sv ${sv?"on f":""}" onclick="tg(${p.id},'saves')">${ic("bookmark")}ذخیره</button>
+<button onclick="location.hash='plugin-'+${p.id};render()">${ic("search")}صفحه</button><button onclick="reportP(${p.id})">${ic("shield")}گزارش</button></div>
+${openC==p.id?`${p.comments.map(c=>`<div class="msg">${avatar(c.u,"sm")}<div class="bub"><b>${esc(c.u)}${tk(c.u)}</b><br>${esc(c.t)}</div></div>`).join("")}<div style="display:flex;gap:8px;margin-top:8px"><input class="plain" id="cm" placeholder="نظر شما..." onkeydown="if(event.key=='Enter')cmt(${p.id})"><button class="btn s" onclick="cmt(${p.id})">${ic("send")}</button></div>`:""}</div>`}
+function del(id){if(confirm("حذف شود؟")){plugins=plugins.filter(p=>p.id!=id);saveAll();render()}}
+function tg(id,k){const p=plugins.find(x=>x.id==id),i=p[k].indexOf(me.name);const was=p.likes.length;i<0?p[k].push(me.name):p[k].splice(i,1);if(k=="likes"&&i<0)addXP(1);saveAll();if(k=="likes"&&was<100&&p.likes.length>=100)confetti();render()}
+function cmt(id){const t=$("#cm").value.trim();if(!t)return;plugins.find(x=>x.id==id).comments.push({u:me.name,t});addXP(2);saveAll();render()}
+function fw(id){const p=plugins.find(x=>x.id==id),t=`${p.name} — Pmmp5 | Plugin\nپشتیبانی: ${p.rid}`;if(navigator.share)navigator.share({text:t}).catch(()=>{});else{navigator.clipboard?.writeText(t);toast("متن پلاگین کپی شد")}}
+function feed(){let l=plugins.filter(p=>(p.status||"ok")=="ok").filter(p=>(mode=="all"||p.mode==mode)&&(!q||(p.name+p.maker).toLowerCase().includes(q.toLowerCase())));
+if(followTab)l=l.filter(p=>(U(me.name).follows||[]).includes(p.owner));
+if(sort=="top")l=[...l].sort((a,b)=>b.likes.length-a.likes.length);if(sort=="vip")l=l.filter(p=>p.type=="vip");if(sort=="free")l=l.filter(p=>p.type!="vip");if(sort=="rate")l=[...l].sort((a,b)=>avgR(b)-avgR(a));
+return l.map(card).join("")||`<div class="card empty">${ic("box")}<p>پلاگینی پیدا نشد</p></div>`}
+function setQ(v){q=v;$("#feed").innerHTML=feed()}
+function pluginPage(id){const p=plugins.find(x=>x.id==id);if(!p)return `<div class="card empty">${ic("box")}<p>پلاگین پیدا نشد</p></div>`;return `<button class="btn s g" onclick="location.hash='';render()">${ic("x")}بازگشت</button>`+card(p)}
+function home(){const nw=[...news].sort((a,b)=>b.pin-a.pin||b.id-a.id).slice(0,3),dl=plugins.reduce((s,p)=>s+(p.dl||0),0);
+return `<div class="hero"><h2 style="margin:0">بزرگ‌ترین مرجع پلاگین PMMP</h2><div style="opacity:.9;font-size:13px;margin-top:4px">پلاگین‌های اختصاصی، با پشتیبانی مستقیم</div>
+<div class="stats"><div><b>${users.length}</b><span>عضو ثبت‌نام‌شده</span></div><div><b>${users.filter(u=>u.tick).length}</b><span>تیک آبی</span></div><div><b>${plugins.length}</b><span>پلاگین</span></div><div><b>${dl}</b><span>دانلود</span></div></div></div>
+${banner()}${boards()}${nw.map(n=>`<div class="card news"><span class="tag">${ic(n.pin?"pin":"news")}${n.pin?"سنجاق‌شده":"خبر"}</span><br><b>${esc(n.t)}</b><div class="mu">${esc(n.b)}</div></div>`).join("")}
+<div class="chips"><div class="chip ${!followTab?"on":""}" onclick="followTab=false;render()">${ic("all")}همه پلاگین‌ها</div><div class="chip ${followTab?"on":""}" onclick="followTab=true;render()">${ic("heart")}دنبال‌شده‌ها</div></div>
+<div class="chips"><div class="chip ${mode=="all"?"on":""}" onclick="mode='all';render()">${ic("all")}همه</div>${MODES.map(m=>`<div class="chip ${mode==m[0]?"on":""}" onclick="mode='${m[0]}';render()">${ic(m[0])}${m[1]}</div>`).join("")}</div>
+<div class="inp">${ic("search")}<input id="sq" placeholder="جستجوی پلاگین یا سازنده..." value="${esc(q)}" oninput="setQ(this.value)"></div>
+<div class="tabs">${[["new","جدیدترین"],["top","محبوب‌ترین"],["vip","VIP"],["free","رایگان"],["rate","پرامتیاز"]].map(s=>`<button class="${sort==s[0]?"on":""}" onclick="sort='${s[0]}';render()">${s[1]}</button>`).join("")}</div>
+<div id="feed">${feed()}</div>`}
+const modesPage=()=>`<h2>گیم مودها</h2><p class="mu">یک گیم مود را انتخاب کن تا پلاگین‌هایش را ببینی</p><div class="modes">${MODES.map(m=>`<div class="mode" style="background:linear-gradient(135deg,${m[3]})" onclick="mode='${m[0]}';go('home')">${ic(m[0])}${m[1]}<small>${m[2]}</small><small>${plugins.filter(p=>p.mode==m[0]).length} پلاگین</small></div>`).join("")}</div>`;
+
+function chatPage(){const pub=tab=="pub",list=pub?chat:pm.filter(x=>(x.f==me.name&&x.to==pmTo)||(x.f==pmTo&&x.to==me.name)),on=users.filter(u=>Date.now()-(seen[u.name]||0)<200000).length;
+return `<div style="display:flex;justify-content:space-between;align-items:center"><h2>چت آنلاین</h2><span class="tag b">${ic("users")}${on} آنلاین</span></div>
+<div class="tabs"><button class="${pub?"on":""}" onclick="tab='pub';render()">${ic("users")}چت همگانی</button><button class="${pub?"":"on"}" onclick="tab='pv';render()">${ic("chat")}چت در پیوی</button></div>
+${pub?"":`<div class="chips">${users.filter(u=>u.name!=me.name).map(u=>`<div class="chip ${u.name==pmTo?"on":""}" onclick="pmTo='${u.name}';render()">${esc(u.name)}</div>`).join("")||'<span class="mu">کاربر دیگری نیست</span>'}</div>`}
+<div class="card" id="cb" style="min-height:260px;max-height:55vh;overflow:auto">${list.map(m=>`<div class="msg ${m.f==me.name?"me":""}">${avatar(m.f,"sm")}<div class="bub"><b>${esc(m.f)}${tk(m.f)}</b><br>${esc(m.t)}<small>${m.tm||""}</small></div></div>`).join("")||`<div class="empty">${ic("chat")}<p>اولین پیام را بفرست</p></div>`}</div>
+${pub||pmTo?`<div style="display:flex;gap:8px"><input class="plain" id="ct" placeholder="پیام..." onkeydown="if(event.key=='Enter')sendC()"><button class="btn s" onclick="sendC()">${ic("send")}</button></div>`:""}`}
+function sendC(){const t=$("#ct").value.trim();if(!t)return;const m={f:me.name,t,tm:tm()};tab=="pub"?chat.push(m):pm.push({...m,to:pmTo,fl:me.name.toLowerCase(),tl:pmTo.toLowerCase()});saveAll();render()}
+
+function uploadPage(){const f=(l,i,x)=>`<label class="l">${l}</label><div class="inp">${ic(i)}${x}</div>`;
+return `<h2>آپلود پلاگین</h2><div class="card">${f("نام پلاگین","box",'<input id="n">')}${f("سازنده پلاگین","user",'<input id="mk">')}
+${f("نوع پلاگین","crown",`<select id="ty" onchange="$('#prw').style.display=this.value=='vip'?'block':'none'"><option value="pub">پابلیک</option>${isAdmin()?'<option value="vip">Vip (فروشی)</option>':""}</select>`)}
+<div id="prw" style="display:none">${f("قیمت پلاگین (تومان)","crown",'<input id="pr" inputmode="numeric">')}</div>
+${f("آیدی روبیکا برای فروش / پشتیبانی","chat",'<input id="rid" placeholder="@Pmmp5_Plugin">')}
+<label class="l">آپلود فایل پلاگین</label><input class="plain" id="fl" type="file">${f("لینک دانلود (اختیاری، برای فایل بزرگ‌تر)","download",'<input id="lnk" placeholder="https://...">')}<label class="l">عکس پلاگین (اختیاری، از گالری)</label><input class="plain" id="im" type="file" accept="image/*">
+${f("انتخاب گیم مود","grid",`<select id="gm">${MODES.map(m=>`<option value="${m[0]}">${m[1]} | ${m[2]}</option>`).join("")}</select>`)}
+<p class="mu">${isOwner()?"شما می‌توانید هر تعداد VIP منتشر کنید.":isAdmin()?`ادمین‌ها حداکثر ۲ پلاگین VIP می‌توانند داشته باشند (استفاده‌شده: ${plugins.filter(p=>p.owner==me.name&&p.type=="vip").length}/۲)`:"اعضای عادی فقط می‌توانند پلاگین عمومی (پابلیک) منتشر کنند."}</p><p style="color:var(--red)">${msg}</p><button class="btn" onclick="doUp()">${ic("upload")}انتشار پلاگین</button></div>`}
+const rd=f=>new Promise(r=>{if(!f)return r("");const x=new FileReader();x.onload=()=>r(x.result);x.readAsDataURL(f)});
+async function doUp(){const f=$("#fl").files[0],i=$("#im").files[0];
+if(!$("#n").value||!$("#mk").value||!$("#rid").value)return err("نام، سازنده و آیدی روبیکا لازم است");
+if($("#ty").value=="vip"){if(!isAdmin())return err("فقط ادمین‌ها می‌توانند VIP منتشر کنند");if(!isOwner()&&plugins.filter(p=>p.owner==me.name&&p.type=="vip").length>=2)return err("ادمین‌ها حداکثر ۲ پلاگین VIP می‌توانند داشته باشند")}
+if($("#ty").value=="vip"&&!$("#pr").value)return err("قیمت را وارد کن");
+if(f&&f.size>6e5)return err("حجم فایل حداکثر ۶۰۰ کیلوبایت؛ برای فایل بزرگ‌تر لینک دانلود بده");
+if(!isAdmin()){const u=U(me.name),d=new Date().toDateString();if(u.upd===d&&(u.upc||0)>=3)return err("سقف ۳ آپلود در روز برای اعضای عادی پر شده؛ فردا دوباره امتحان کن");}
+const stt=isAdmin()?"ok":"pending";
+plugins.unshift({id:Date.now(),name:$("#n").value,maker:$("#mk").value,type:$("#ty").value,price:$("#pr")?.value||"",rid:$("#rid").value,file:f?await rd(f):$("#lnk").value.trim(),fname:f?.name||"",img:await cimg(i),mode:$("#gm").value,owner:me.name,likes:[],saves:[],comments:[],dl:0,status:stt,ratings:{}});
+if(!isAdmin()){const u=U(me.name),d=new Date().toDateString();if(u.upd!==d){u.upd=d;u.upc=0}u.upc=(u.upc||0)+1}
+addXP(5);saveAll();mode="all";go("home");toast(stt=="ok"?"پلاگین منتشر شد":"برای تایید RealRaven ارسال شد")}
+const newsPage=()=>!isOwner()?"":`<h2>تولید خبر</h2><div class="card"><div class="inp">${ic("news")}<input id="nt" placeholder="عنوان خبر"></div><textarea class="plain" id="nb" rows=4 placeholder="متن خبر"></textarea><br><br><button class="btn" onclick="if(!$('#nt').value)return;news.unshift({id:Date.now(),t:$('#nt').value,b:$('#nb').value,pin:0});saveAll();go('home');toast('خبر منتشر شد')">${ic("send")}انتشار خبر</button></div>`;
+const avgR=p=>{const v=Object.values(p.ratings||{});return v.length?v.reduce((a,b)=>a+b,0)/v.length:0};
+function queueCard(){if(!isAdmin())return"";const q=plugins.filter(p=>(p.status||"ok")=="pending");
+return `<div class="card"><h3>${ic("box")} صف تایید پلاگین‌ها (${q.length})</h3>${q.map(p=>`<div class="pq"><b>${esc(p.name)}</b> از ${esc(p.owner)}${tk(p.owner)}<div style="display:flex;gap:6px;margin-top:6px"><button class="btn s" onclick="pq_ok(${p.id})">${ic("check")}تایید</button><button class="btn s r" onclick="pq_no(${p.id})">${ic("x")}رد</button></div></div>`).join("")||'<span class="mu">صفی نیست</span>'}</div>`}
+function pq_ok(id){const p=plugins.find(x=>x.id==id);p.status="ok";saveAll();logAct("پلاگین «"+p.name+"» تایید شد");render()}
+function pq_no(id){const p=plugins.find(x=>x.id==id);plugins=plugins.filter(x=>x.id!=id);saveAll();logAct("پلاگین «"+p.name+"» رد شد");render()}
+function reportsCard(){if(!isOwner())return"";return `<div class="card"><h3>${ic("shield")} گزارش‌های تخلف (${reports.length})</h3>${reports.map(r=>`<div class="row"><span>${esc(r.by)} ← ${esc(r.target)}<div class="mu">${esc(r.reason)}</div></span><button class="btn s r" onclick="closeReport('${r.id}')">${ic("trash")}بستن</button></div>`).join("")||'<span class="mu">گزارشی نیست</span>'}</div>`}
+function closeReport(id){db.collection("reports").doc(String(id)).delete().catch(()=>{});toast("بسته شد")}
+function logsCard(){if(!isOwner())return"";return `<div class="card"><h3>${ic("users")} لاگ فعالیت ادمین‌ها</h3>${logs.slice(0,30).map(l=>`<div class="row"><span>${esc(l.u)}${tk(l.u)}: ${esc(l.t)}</span><span class="mu">${l.tm||""}</span></div>`).join("")||'<span class="mu">فعالیتی ثبت نشده</span>'}</div>`}
+function adminPage(){if(!isAdmin())return"";
+if(!isOwner())return `<h2>پنل ادمین</h2>${queueCard()}`;
+return `<h2>پنل اوپراتور</h2>${queueCard()}${reportsCard()}${logsCard()}<div class="hero"><b>خوش آمدی ${OWNER}</b><div class="stats"><div><b>${users.length}</b><span>عضو</span></div><div><b>${users.filter(u=>u.admin).length}</b><span>ادمین</span></div><div><b>${news.length}</b><span>خبر</span></div></div></div>
+<div class="card"><h3>${ic("crown")} ادمین کردن / تیک آبی</h3>${users.map(u=>`<div class="row"><span style="display:flex;gap:8px;align-items:center">${avatar(u.name,"sm")}${esc(u.name)}${tk(u.name)}${u.admin?'<span class="tag">ادمین</span>':""}</span><span style="display:flex;gap:6px">
+${u.name!=OWNER?`<button class="btn s g" onclick="U('${u.name}').admin=!U('${u.name}').admin;saveAll();render()">${ic("shield")}</button>`:""}<button class="btn s" onclick="U('${u.name}').tick=!U('${u.name}').tick;saveAll();render()">${ic("check")}</button></span></div>`).join("")}</div>
+${ptsCard()}${bannerCard()}<div class="card"><h3>${ic("pin")} مدیریت خبرها</h3>${news.map(n=>`<div class="row"><span>${esc(n.t)}</span><span style="display:flex;gap:6px"><button class="btn s ${n.pin?"":"g"}" onclick="news.find(x=>x.id==${n.id}).pin=${n.pin?0:1};saveAll();render()">${ic("pin")}</button><button class="btn s r" onclick="news=news.filter(x=>x.id!=${n.id});saveAll();render()">${ic("trash")}</button></span></div>`).join("")||'<span class="mu">خبری نیست</span>'}</div>`}
+const savesPage=()=>`<h2>ذخیره‌شده‌ها</h2>${plugins.filter(p=>p.saves.includes(me.name)).map(card).join("")||`<div class="card empty">${ic("bookmark")}<p>چیزی ذخیره نکردی</p></div>`}`;
+const settingsPage=()=>`<h2>تنظیمات</h2><div class="card"><div class="row"><span>${ic("moon")} حالت شب</span><button class="btn s" onclick="theme()">تغییر</button></div>
+<div class="row"><span>${ic("grid")} حالت فشرده (گوشی ضعیف)</span><button class="btn s" onclick="compact()">تغییر</button></div>
+<div class="row"><span>${ic("user")} نام کاربری</span><b>${esc(me.name)}</b></div><div class="row" style="border:0"><span>${ic("phone")} موبایل</span><b>${esc(U(me.name)?.phone||"")}</b></div></div>
+<div class="card"><h3>${ic("news")} درباره ما</h3><p class="mu">Pmmp5 | Plugin مرجع تخصصی پلاگین‌های PMMP برای گیم مودهای مختلف است. سازندگان می‌توانند پلاگین خود را منتشر کنند و اعضا می‌توانند آن‌ها را امتحان، لایک و دانلود کنند. خرید نسخه‌های VIP و پشتیبانی فقط از طریق آیدی روبیکا هر پلاگین انجام می‌شود.</p><p class="mu">پشتیبانی سایت: ${OWNER} | روبیکا: @Pmmp5_Plugin</p></div>`;
+function compact(){document.body.classList.toggle("compact");S("compact",document.body.classList.contains("compact"))}
+function theme(){const d=document.documentElement;d.dataset.theme=d.dataset.theme=="dark"?"light":"dark";S("theme",d.dataset.theme)}
+const logout=()=>fbAuth.signOut();
+function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("load-failed:"+src));document.head.appendChild(s)})}
+function withTimeoutScripts(p,ms){return Promise.race([p,new Promise((_,rej)=>setTimeout(()=>rej(new Error("timeout")),ms))])}
+function initFirebase(){
+withTimeoutScripts(Promise.all([
+loadScript("https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"),
+loadScript("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"),
+loadScript("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js")
+]),9000).then(()=>{
+firebase.initializeApp(FIREBASE_CONFIG);
+fbAuth=firebase.auth();db=firebase.firestore();
+fbAuth.onAuthStateChanged(u=>{unsub.forEach(f=>f());unsub=[];
+if(!u){me=null;users=[];plugins=[];news=[];chat=[];pm=[];if(page!="signup")page="login";render();return}
+if(signing)return;start(u.displayName||u.email.split("@")[0])});
+if(L("theme",""))document.documentElement.dataset.theme=L("theme","");
+if(L("compact",false))document.body.classList.add("compact");
+setPal(L("pal",0));
+render();
+}).catch(()=>{
+APP.innerHTML='<div class="card" style="margin-top:30px;text-align:center"><h2>اتصال برقرار نشد</h2><p class="mu">سایت لود شد ولی اتصال به سرویس Firebase برقرار نشد. این یعنی فیلترشکن روشن نیست، سرورش کند است یا این آدرس را مسدود کرده.</p><p class="mu">یک فیلترشکن دیگر یا سرور دیگری (ترجیحاً هلند یا آلمان) را امتحان کن و دکمه زیر را بزن.</p><button class="btn" onclick="location.reload()">تلاش دوباره</button></div>'
+})}
+const lvl=xp=>Math.floor(Math.sqrt(xp/10))+1;
+function addXP(n){const u=U(me.name);const was=lvl(u.xp||0);u.xp=(u.xp||0)+n;saveAll();if(lvl(u.xp)>was)toast("سطح شما بالا رفت: سطح "+lvl(u.xp))}
+function userSearch(){const n=prompt("نام کاربری را وارد کن:");if(!n)return;const u=U(n.trim());if(!u)return toast("کاربری با این نام پیدا نشد");openU(u.name)}
+
+
+const BAN=["linear-gradient(135deg,#f5a623,#ef4444,#7a5cff)","linear-gradient(135deg,#0ea5e9,#6366f1,#a855f7)","linear-gradient(135deg,#10b981,#06b6d4,#3b82f6)","linear-gradient(135deg,#ec4899,#8b5cf6)","linear-gradient(135deg,#111827,#4b5563,#f5a623)","linear-gradient(135deg,#f43f5e,#fb923c,#facc15)"];
+const PAL=[["#2f6dff","linear-gradient(135deg,#4a82ff,#7a5cff)"],["#10b981","linear-gradient(135deg,#10b981,#06b6d4)"],["#f43f5e","linear-gradient(135deg,#f43f5e,#fb923c)"],["#a855f7","linear-gradient(135deg,#a855f7,#ec4899)"],["#f5a623","linear-gradient(135deg,#f5a623,#ef4444)"]];
+let viewU=null;
+const openU=n=>{viewU=n;go("profile")};
+function setPal(i){const r=document.documentElement.style;r.setProperty("--pr",PAL[i][0]);r.setProperty("--g",PAL[i][1]);i?r.setProperty("--hg",PAL[i][1]):r.removeProperty("--hg");S("pal",i)}
+const lkOf=n=>plugins.filter(p=>p.owner==n).reduce((s,p)=>s+p.likes.length,0);
+function banner(){const b=settings.find(x=>x.id=="banner");if(!b||!b.on||(!b.t&&!b.img))return"";const l=/^https?:/.test(b.l||"")?b.l:"#";
+return `<a class="adb" href="${esc(l)}" target="_blank">${b.img?`<img src="${b.img}">`:""}<div><span class="tag">${ic("crown")}تبلیغات</span><br><b>${esc(b.t||"")}</b></div></a>`}
+const rows=a=>a.map((x,i)=>`<div class="row" style="cursor:pointer" onclick="openU('${x.n}')"><span style="display:flex;gap:10px;align-items:center"><b class="rk r${i}">${i+1}</b>${avatar(x.n,"sm")}${esc(x.n)}${tk(x.n)}</span><span class="tag b">${x.v}</span></div>`).join("");
+function boards(){const top=users.map(u=>({n:u.name,v:lkOf(u.name)})).filter(x=>x.v>0).sort((a,b)=>b.v-a.v).slice(0,5);
+const tks=users.filter(u=>u.tick).sort((a,b)=>(b.pts||0)-(a.pts||0)).slice(0,10).map(u=>({n:u.name,v:(u.pts||0)+" امتیاز"}));
+return `<div class="card"><h3>${ic("heart")} لیدربرد لایک</h3>${rows(top)||'<div class="mu">هنوز لایکی ثبت نشده</div>'}</div><div class="card"><h3><span class="tick" style="width:20px;height:20px">${ic("check")}</span> برترین‌های تیک آبی</h3>${rows(tks)||'<div class="mu">هنوز کسی تیک آبی ندارد</div>'}</div>`}
+const badgeList=(u,mine,lk)=>[[u.name==OWNER,"crown","اوپراتور"],[u.admin,"shield","ادمین"],[u.tick,"check","تیک آبی"],[mine.length>=1,"box","سازنده"],[mine.length>=5,"upload","۵ پلاگین"],[lk>=10,"heart","۱۰ لایک"],[mine.some(p=>p.type=="vip"),"crown","فروشنده VIP"]].filter(b=>b[0]);
+function profile(){const nm=viewU||me.name,u=U(nm)||{name:nm},own=nm==me.name,ow=nm==OWNER,mine=plugins.filter(p=>p.owner==nm),lk=lkOf(nm),dl=mine.reduce((s,p)=>s+(p.dl||0),0),bg=u.cover?`url(${u.cover}) center/cover`:BAN[u.theme||0],em=t=>`<div class="card empty">${ic("box")}<p>${t}</p></div>`;const xp=u.xp||0,lv=lvl(xp),pinned=u.pin?mine.find(p=>p.id==u.pin):null,isFollowing=(U(me.name).follows||[]).includes(nm);
+return `<div class="card" style="padding:0;overflow:hidden"><div class="pcover" style="background:${bg}"></div><div style="padding:0 18px 18px;text-align:center">
+<div class="pav ${ow?"ring":""}">${avatar(nm,"big")}</div>
+<h2 class="${ow?"shine":""}" style="margin:8px 0 2px">${esc(nm)}${tk(nm)}</h2>${u.title?`<div class="mu">${esc(u.title)}</div>`:""}
+<span class="tag">${ic(ow?"crown":u.admin?"shield":"user")}${ow?"اوپراتور":u.admin?"ادمین":"عضو"}</span>
+<p class="mu" style="margin:10px 0">${esc(u.bio||"")||"بیوگرافی ثبت نشده"}</p>
+<div class="soc">${u.rbk?`<a href="https://rubika.ir/${esc(u.rbk.replace("@",""))}" target="_blank">${ic("chat")}</a>`:""}${u.tg?`<a href="https://t.me/${esc(u.tg.replace("@",""))}" target="_blank">${ic("send")}</a>`:""}${u.yt?`<a href="${esc(u.yt)}" target="_blank">${ic("box")}</a>`:""}</div>
+<div class="stats pst"><div><b>${mine.length}</b><span>پلاگین</span></div><div><b>${lk}</b><span>لایک</span></div><div><b>${dl}</b><span>دانلود</span></div>${u.tick?`<div><b>${u.pts||0}</b><span>امتیاز</span></div>`:""}</div>
+<div style="margin:10px 0"><div class="row" style="border:0;padding:4px 0"><span class="mu">سطح ${lv}</span><span class="mu">${xp} XP</span></div><div class="xpbar"><div style="width:${Math.min(100,(xp%(lv*lv*10||10))/((lv*lv*10)||10)*100)}%"></div></div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px">${badgeList(u,mine,lk).map(b=>`<span class="tag b">${ic(b[1])}${b[2]}</span>`).join("")}</div>
+${!own?`<div style="display:flex;gap:8px;justify-content:center;margin-top:14px"><button class="btn s ${isFollowing?"g":""}" onclick="follow('${nm}')">${ic("heart")}${isFollowing?"دنبال می‌کنی":"دنبال کردن"}</button><button class="btn s" onclick="tab='pv';pmTo='${nm}';go('chat')">${ic("chat")}ارسال پیام</button></div>`:""}
+</div></div>
+${own?editCard(u,ow):""}
+${pinned?`<h3>${ic("pin")} پلاگین برگزیده</h3>${card(pinned)}`:""}
+<h3>${own?"پلاگین‌های من":"پلاگین‌ها"}</h3>${mine.filter(p=>p.id!=u.pin).map(card).join("")||em("هنوز پلاگینی نیست")}
+${own?`${activityCard()}<h3>ذخیره‌شده‌ها</h3>${plugins.filter(p=>p.saves.includes(me.name)).map(card).join("")||em("چیزی ذخیره نکردی")}${settingsCard()}`:""}`}
+function activityCard(){const mine=plugins.filter(p=>p.owner==me.name).slice(0,6);
+const items=mine.map(p=>({t:"پلاگین «"+p.name+"» منتشر شد",id:p.id}));
+return `<div class="card"><h3>${ic("news")} فعالیت اخیر</h3>${items.map(x=>`<div class="row"><span>${esc(x.t)}</span></div>`).join("")||'<span class="mu">فعالیتی ثبت نشده</span>'}</div>`}
+function editCard(u,ow){const mine=plugins.filter(p=>p.owner==me.name);return `<div class="card"><h3>${ic("settings")} ویرایش پروفایل</h3><label class="l">بیوگرافی</label><textarea class="plain" id="bio" rows=3 maxlength=160>${esc(u.bio||"")}</textarea>
+<label class="l">آیدی روبیکا</label><input class="plain" id="s_rbk" value="${esc(u.rbk||"")}" placeholder="@username">
+<label class="l">آیدی تلگرام</label><input class="plain" id="s_tg" value="${esc(u.tg||"")}" placeholder="@username">
+<label class="l">لینک یوتیوب</label><input class="plain" id="s_yt" value="${esc(u.yt||"")}" placeholder="https://...">
+${mine.length?`<label class="l">پلاگین برگزیده پین‌شده</label><select class="plain" id="s_pin"><option value="">هیچ‌کدام</option>${mine.map(p=>`<option value="${p.id}" ${u.pin==p.id?"selected":""}>${esc(p.name)}</option>`).join("")}</select>`:""}
+<label class="l">عکس پروفایل (از گالری)</label><input class="plain" type="file" accept="image/*" onchange="setAv(this.files[0])"><br><br><button class="btn" onclick="saveBio()">${ic("check")}ذخیره</button>
+${ow?`<hr style="border:0;border-top:1px solid var(--bd);margin:18px 0"><h3>${ic("crown")} شخصی‌سازی ویژه اوپراتور</h3><label class="l">لقب</label><input class="plain" id="ttl" value="${esc(u.title||"")}" placeholder="مثلاً مؤسس Pmmp5"><br><br>
+<label class="l">رنگ بنر</label><div class="chips">${BAN.map((g,i)=>`<div class="chip" style="background:${g};min-width:70px;height:40px;border:0" onclick="setBan(${i})"></div>`).join("")}</div>
+<label class="l">یا عکس بنر</label><input class="plain" id="cvf" type="file" accept="image/*"><br><br><button class="btn" onclick="saveOwner()">${ic("crown")}اعمال</button>`:""}</div>`}
+async function setAv(f){if(!f)return;const m=U(me.name);if(!m)return;m.av=await cimg(f,160);saveAll();toast("عکس پروفایل تغییر کرد");render()}
+function saveBio(){const m=U(me.name);if(!m)return;m.bio=$("#bio").value.slice(0,160);if($("#s_rbk"))m.rbk=$("#s_rbk").value.trim();if($("#s_tg"))m.tg=$("#s_tg").value.trim();if($("#s_yt"))m.yt=$("#s_yt").value.trim();if($("#s_pin"))m.pin=$("#s_pin").value?Number($("#s_pin").value):"";saveAll();toast("ذخیره شد")}
+function setBan(i){const m=U(me.name);m.theme=i;m.cover="";saveAll();render()}
+async function saveOwner(){const m=U(me.name),f=$("#cvf").files[0];m.title=$("#ttl").value.slice(0,40);if(f)m.cover=await cimg(f,900);saveAll();toast("اعمال شد");render()}
+const settingsCard=()=>`<div class="card"><h3>${ic("settings")} تنظیمات</h3><label class="l">رنگ تم</label><div style="margin:8px 0 14px">${PAL.map((p,i)=>`<span class="pal" style="background:${p[1]}" onclick="setPal(${i})"></span>`).join("")}</div>
+<div class="row"><span>${ic("moon")} حالت شب</span><button class="btn s" onclick="theme()">تغییر</button></div>
+<div class="row"><span>${ic("share")} اشتراک پروفایل</span><button class="btn s g" onclick="navigator.clipboard?.writeText('پروفایل ${esc(me.name)} در Pmmp5 | Plugin');toast('کپی شد')">کپی</button></div><br><button class="btn r" onclick="logout()">${ic("logout")}خروج از حساب</button></div>`;
+const ptsCard=()=>`<div class="card"><h3>${ic("crown")} امتیاز تیک آبی‌ها</h3>${users.filter(u=>u.tick).map(u=>`<div class="row"><span style="display:flex;gap:8px;align-items:center">${avatar(u.name,"sm")}${esc(u.name)}</span><span style="display:flex;gap:4px;align-items:center">${[-10,-1].map(d=>`<button class="btn s g" onclick="addPts('${u.name}',${d})">${d}</button>`).join("")}<b style="min-width:34px;text-align:center">${u.pts||0}</b>${[1,10].map(d=>`<button class="btn s" onclick="addPts('${u.name}',${d})">+${d}</button>`).join("")}</span></div>`).join("")||'<span class="mu">کسی تیک آبی ندارد</span>'}</div>`;
+const addPts=(n,d)=>{const u=U(n);u.pts=Math.max(0,(u.pts||0)+d);saveAll();render()};
+function bannerCard(){const b=settings.find(x=>x.id=="banner")||{};return `<div class="card"><h3>${ic("news")} بنر تبلیغاتی</h3><div class="inp">${ic("news")}<input id="bt" placeholder="متن تبلیغ" value="${esc(b.t||"")}"></div><div class="inp">${ic("share")}<input id="bl" placeholder="لینک (https://...)" value="${esc(b.l||"")}"></div><label class="l">عکس بنر (اختیاری)</label><input class="plain" id="bi" type="file" accept="image/*"><br><br><div style="display:flex;gap:8px"><button class="btn" onclick="saveBanner(true)">انتشار بنر</button><button class="btn g" onclick="saveBanner(false)">خاموش</button></div></div>`}
+async function saveBanner(on){let b=settings.find(x=>x.id=="banner");if(!b){b={id:"banner"};settings.push(b)}b.t=$("#bt").value;b.l=$("#bl").value;b.on=on;const f=$("#bi").files[0];if(f)b.img=await cimg(f,900);saveAll();toast(on?"بنر منتشر شد":"بنر خاموش شد");render()}
+window.addEventListener("hashchange",()=>{render()});
+function render(){const a=$("#app");if(me&&location.hash.startsWith("#plugin-")){const vp=location.hash.split("-")[1];a.innerHTML=`<div class="top"><div class="brand"><div class="logo">${LOGOIMG}</div>Pmmp5 | Plugin</div></div>`+pluginPage(vp);return}
+if(!me){a.innerHTML=auth(page=="signup"?"signup":"login");return}
+if(page=="login"||page=="signup")page="home";
+const body={home,modes:modesPage,chat:chatPage,upload:uploadPage,news:newsPage,admin:adminPage,saves:savesPage,profile,settings:settingsPage}[page]();
+const nav=[["home","home","خانه"],["modes","grid","گیم مود"],["chat","chat","چت"],["upload","upload","آپلود"],...(isOwner()?[["news","news","خبر"],["admin","crown","پنل"]]:(isAdmin()?[["admin","shield","پنل"]]:[]))];
+a.innerHTML=`<div class="top"><div class="brand" style="cursor:pointer" onclick="go('home')"><div class="logo">${LOGOIMG}</div>Pmmp5 | Plugin</div><div style="display:flex;gap:10px;align-items:center"><div onclick="userSearch()" style="cursor:pointer">${ic("search")}</div><div onclick="openU(me.name)" style="cursor:pointer">${avatar(me.name)}</div></div></div>
+${notifOpen?`<div class="menu" style="left:auto;right:14px">${notifList().map(n=>`<div style="cursor:default">${n}</div>`).join("")||'<div class="mu" style="cursor:default">چیزی نیست</div>'}</div>`:""}
+${menu?`<div class="menu"><div onclick="go('profile')">${ic("user")}پروفایل</div><div onclick="go('home')">${ic("grid")}پنل کاربری</div><div onclick="go('saves')">${ic("bookmark")}ذخیره‌شده‌ها</div><div onclick="go('settings')">${ic("settings")}تنظیمات</div><div onclick="logout()" style="color:var(--red)">${ic("logout")}خروج</div></div>`:""}
+${body}<footer>© ${new Date().getFullYear()} Pmmp5 | Plugin — همه حقوق محفوظ است<br>ساخته شده توسط Raven ${ic("box")} • روبیکا: @Pmmp5_Plugin</footer>
+<div class="nav">${nav.map(n=>`<button class="${page==n[0]?"on":""}" onclick="go('${n[0]}')">${ic(n[1])}${n[2]}</button>`).join("")}</div>`;
+const cb=$("#cb");if(cb)cb.scrollTop=cb.scrollHeight}
+initFirebase();
+</script></body></html>
